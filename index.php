@@ -1,6 +1,6 @@
 <?php
 $siteName = 'Eric Simba TechHub Digital Skills Center';
-$description = 'Digital technology services and practical digital skills training.';
+$description = 'Digital technology services and practical digital skills training in Nyamasheke, Rwanda.';
 ?><!doctype html>
 <html lang="rw">
 <head>
@@ -59,10 +59,9 @@ $description = 'Digital technology services and practical digital skills trainin
     <section class="contact" id="contact"><div class="wrap">
       <h2 class="section-title">Twandikire</h2>
       <p class="intro">Ukeneye serivisi cyangwa ushaka kwitabira amahugurwa? Twandikire ukoresheje email cyangwa telefone.</p>
-      <p><strong>Email:</strong> <a href="mailto:REPLACE_WITH_YOUR_EMAIL">REPLACE_WITH_YOUR_EMAIL</a><br>
-         <strong>Telefone/WhatsApp:</strong> <a href="tel:+250000000000">REPLACE_WITH_YOUR_PHONE</a><br>
-         <strong>Aho dukorera:</strong> REPLACE_WITH_YOUR_LOCATION</p>
-      <p class="small">Hindura email, telefone n’aho mukorera mbere yo gusangiza abantu uru rubuga.</p>
+      <p><strong>Email:</strong> <a href="mailto:ericnshimiyumukiza2003@gmail.com">ericnshimiyumukiza2003@gmail.com</a><br>
+         <strong>Telefone/WhatsApp:</strong> <a href="tel:+250793133284">0793133284</a><br>
+         <strong>Aho dukorera:</strong> Nyamasheke, Tyazo, Macuba, Rwanda</p>
     </div></section>
   </main>
   <footer><div class="wrap">&copy; <?= date('Y') ?> <?= htmlspecialchars($siteName, ENT_QUOTES, 'UTF-8') ?>. All rights reserved.</div></footer>
